@@ -1,25 +1,17 @@
 # Pistas e acontecimentos
 
-## Os livros
+O quadro atualizado está em [[Estado da investigação]]. O [[Mapa da trama em mesa]] organiza os nós e suas conexões. A ordem e a circulação das revelações estão em [[Fluxo das descobertas]].
 
-Páginas, nomes e referências a pessoas desaparecem ou mudam. Um livro de druidismo passa a apresentar a autoria de Jonh car’nel. A runa da vida nele é semelhante à de Karla, mas parece mais primal.
+## Fios ativos
 
-## O mural
+- **Libertar Renné:** a prisão continua. A loira que descansou é outra pessoa.
+- **Livros alterados:** nomes, referências e páginas somem; Emília conseguiu conservar uma cópia nesta ocorrência.
+- **Livro, encaixe e chave:** Érica confiscou o volume. Bianca usou o cristal de Priscila no anel vermelho de Renné.
+- **Penelope e Solstício:** assinatura, relato de Frida, símbolo e foto convergem, sem provar parentesco com Emília.
+- **Testemunhas do passado:** Raize, Taglia e Érica aparecem na foto. O contexto ainda precisa ser perguntado.
+- **Telia:** canção, penas e ameaça percebida sustentam perguntas.
+- **Twilight e perseguidores:** Hug foi nomeado; Bark aparece como nome no desenho. O estado visitado tem percepção e movimento próprios ainda pouco compreendidos.
 
-Emília encontra a imagem de uma guardiã de espada e de uma jovem parecida consigo, com uma flor e um livro. Reconhece a guardiã quando encontra Renné. Durante o confronto, Renné olha para Emília e diz o nome Penelope.
+## Último estado
 
-## A prisão
-
-Renné conta que uma mulher e duas outras pessoas participaram de seu confinamento. Aponta uma porta para outros espaços de prisão. Três anéis a prendem quando Emília tenta ajudá-la.
-
-## As chaves
-
-A Grande Bruxa diz haver três chaves pela Academia: uma dela e duas de seus amigos. Afirma que elas permitem libertar Renné e indica Raize e seus amigos como pessoas a procurar.
-
-## O trato
-
-Bianca pede que a bruxa desapareça com todos os males que deixou. A presença aceita. Uma chama arde e se apaga em seu coração.
-
-## Próximo encontro
-
-Raize e Érica se aproximam da biblioteca. Os alunos se preparam para fugir. O grupo chegou ao nível 2.
+Melina voltou à forma de onça. O anel vermelho cedeu e Renné ainda está presa. Telia esperava junto à saída da biblioteca azul. [[Primeiro arco - Do zoológico à primeira chave|Primeiro arco]] · [[Estado da investigação]].

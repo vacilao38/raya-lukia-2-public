@@ -6,7 +6,7 @@ Os alunos estudam, praticam magia e convivem em salas, pátios, quadras, bibliot
 
 ## Lugares
 
-[[Sala 24b]] · [[Biblioteca]] · [[Zoológico]] · [[Quadra e dormitórios]] · [[Biblioteca azul]]
+[[Sala 24b]] · [[Biblioteca]] · [[Zoológico]] · [[Quadra e dormitórios]] · [[Campo de atletismo]] · [[Biblioteca azul]]
 
 ## Convivência
 

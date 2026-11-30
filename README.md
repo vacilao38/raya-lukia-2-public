@@ -1,7 +1,9 @@
-# Raya Lukia — Edição dos jogadores
+# Twilight and the Ghost — Edição dos jogadores
 
-Abra esta pasta como um cofre no Obsidian e comece por [[Comece aqui]].
+Abra esta pasta como um cofre no Obsidian e comece por [[Comece aqui]]. A campanha já usou os títulos TWILIGHT RPG, Reflexos, Raya Lukia 2 e Cadna.
 
-Para uma leitura direta, abra `Eventos - leitura.html` no navegador. A página inclui todos os relatos e botões para copiar as mensagens de WhatsApp e Discord.
+No navegador, abra `Eventos - leitura.html` e `Acompanhamento/mapa-da-trama.html`. As páginas funcionam sem servidor e sem internet. O mapa oferece busca, filtros, visão geral, lista acessível e detalhes das conexões. O JSON e o Canvas acompanham a mesma seleção de informações.
 
-Os relatos também estão em Markdown na pasta `Eventos`. Cada arquivo de texto em `Compartilhar` corresponde a uma mensagem pronta para copiar. As partes numeradas devem ser enviadas na ordem.
+Os arquivos em `Compartilhar/WhatsApp` e `Compartilhar/Discord` são textos prontos para copiar. Envie as partes numeradas na ordem. O resumo rápido fica separado do relato completo. Nenhuma mensagem é enviada automaticamente.
+
+As notas de investigação separam observações, testemunhos, teorias e perguntas. Use [[Diário de teorias]] para anotar suas próprias propostas. As fontes editoriais e os limites estão em [[Fontes da edição]].

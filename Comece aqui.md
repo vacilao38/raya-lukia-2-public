@@ -1,23 +1,26 @@
-# Raya Lukia — Caderno dos jogadores
+# Twilight and the Ghost — Caderno dos jogadores
 
-Bem-vindos à Academia Raya Lukia.
+Bem-vindos à Academia Raya Lukia. A campanha se chama Twilight and the Ghost. Entre os títulos anteriores estão TWILIGHT RPG, Reflexos, Raya Lukia 2 e Cadna.
 
-Este caderno reúne os acontecimentos de Reflexos, os encontros entre os alunos e os lugares e pessoas conhecidos pelo grupo. O conteúdo aqui publicado é conhecimento compartilhado dos personagens e jogadores.
+## Sessão atual
 
-## Ler a história
+- [[sessao-4|Sessão 4 — relato completo]]
+- [[Sessão 4 - Resumo rápido|Sessão 4 — resumo rápido]]
+- [[Primeiro arco - Do zoológico à primeira chave|Compilado do primeiro arco]]
+- [[Estado da investigação|O que temos e o que falta esclarecer]]
+- [[Mapa da trama em mesa|Mapa mental da trama]]
+- [[Fluxo das descobertas|Ordem das descobertas e quem as recebeu]]
+- [[Diário de teorias|Espaço para registrar e revisar teorias]]
 
+## História e consulta
+
+- [[sessao-3|Sessão 3 — relato completo]] · [[Sessão 3 - Resumo rápido|Resumo da sessão 3]]
+- [[sessao-2|Sessão 2 — relato completo]] · [[Sessão 2 - Resumo rápido|Resumo da sessão 2]]
 - [[sessao-1|Sessão 1 — A biblioteca oculta e a prisão de Renné]]
 - [[Interações|Interações entre os alunos]]
-- [[Pistas e acontecimentos|Pistas e acontecimentos]]
+- [[Pessoas conhecidas]] · [[Academia Raya Lukia]] · [[Mundo conhecido]]
+- [[Pistas e acontecimentos]] · [[Fontes da edição]]
 
-## Consultar
+Abra `Eventos - leitura.html` para ler e copiar relatos. Abra `Acompanhamento/mapa-da-trama.html` para pesquisar os nós e consultar suas relações no navegador. Ambos funcionam sem internet. O mapa também existe em formato Canvas para o Obsidian.
 
-- [[Academia Raya Lukia|A Academia]]
-- [[Pessoas conhecidas|Pessoas conhecidas]]
-- [[Vida na Academia|Vida na Academia]]
-- [[Mundo conhecido|Mundo conhecido]]
-- [[Sala 24b]] · [[Biblioteca]] · [[Biblioteca azul]] · [[Zoológico]] · [[Quadra e dormitórios]]
-
-Para ler os eventos em uma página, abra `Eventos - leitura.html`. Os textos para copiar estão em `Compartilhar/WhatsApp` e `Compartilhar/Discord`.
-
-As datas das interações identificam os registros das mensagens.
+Este caderno compartilha o material publicado com personagens e jogadores, conforme o acordo da mesa. O histórico ainda informa quem presenciou cada cena. Quadros de encerramento são identificados como cenas mostradas à mesa, e não como diálogos ouvidos pelos protagonistas.
